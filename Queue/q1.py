@@ -36,7 +36,42 @@ class Queue:
 
         print()
 
+    def peek(self):
+        if self.front is None:
+            print("Empty Queue")
+        else:
+            print("Front:",self.front.data)
 
+    def get_rear(self):
+        if self.rear is None:
+            print("Empty Queue")
+        else:
+            print("rear:",self.rear.data)
+
+    def size_of(self):
+        temp=self.front
+        count=0
+        while temp:
+            count+=1
+            temp=temp.next
+        print("size is:",count)
+
+    def is_empty(self):
+        if self.front is None:
+            print("empty queue")
+        else:
+            print("Not empty")
+
+    def search(self,value):
+        a=value
+        temp=self.front
+        while temp:
+            if temp.data == a:
+                print("found")
+                return
+            else:
+                temp=temp.next
+        print("not found")
 q = Queue()
 
 q.enqueue(Node(15))
@@ -53,3 +88,9 @@ q.dequeue()
 
 print("Queue after dequeue:")
 q.print()
+
+q.peek()
+q.get_rear()
+q.size_of()
+q.is_empty()
+q.search(30)
