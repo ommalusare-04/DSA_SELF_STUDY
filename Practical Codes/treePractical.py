@@ -42,7 +42,7 @@ class BST:
             print("Empty tree")
         while temp.left is not None:
             temp=temp.left
-        print(f"mimimun:{temp.data}")
+        print(f"\nmimimun:{temp.data}")
 
         temp=self.root
         while temp.right is not None:
@@ -53,9 +53,8 @@ class BST:
     def score_above_50(self, rt):
         if rt is None:
             return 0
-        count = 0
-        if rt.data > 50:
-            count = 1
+        count = 1
+        
         count += self.score_above_50(rt.left)
         count += self.score_above_50(rt.right)
         return count
@@ -81,7 +80,7 @@ class BST:
             sum=rt.data
             sum=sum+self.sum_of_nodes(rt.left)
             sum=sum+self.sum_of_nodes(rt.right)
-        return sum
+            return sum
 
     def lenght_of_Nodes(self,rt):
         if rt is None:
