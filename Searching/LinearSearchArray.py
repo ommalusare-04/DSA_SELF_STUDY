@@ -4,6 +4,7 @@ for i in range(num):
     item=int(input("enter the numbers:"))
     arr.append(item)
 
+
 print(arr)
 key=int(input("enter the key:"))
 for i in range(len(arr)):
